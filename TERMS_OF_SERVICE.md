@@ -95,8 +95,8 @@ O desenvolvedor pode atualizar estes termos a qualquer momento. O uso continuado
 
 Para questões sobre estes Termos de Serviço, entre em contato através de:
 
-- **Discord:** [Adicione seu usuário Discord]
-- **Email:** [Adicione seu email]
+- **Discord:** 2hiu
+- **Email:** clarappyetra8@gmail.com
 - **Repositório:** https://github.com/woiiwoo/discord-bot-terms
 
 ## 13. Isenção Adicional sobre Conformidade com Discord
